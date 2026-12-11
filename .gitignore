@@ -9,3 +9,4 @@ Thumbs.db
 *.wav
 __pycache__/
 *.pyc
+/.isymcp-duet
